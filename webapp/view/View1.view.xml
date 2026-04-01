@@ -29,6 +29,7 @@
           <Text text="{ProductID}"/>
           <Text text="{ProductName}"/>
           <Text text="{Price}"/>
+          <Button text='Add Product'></Button>
         </cells>
       </ColumnListItem>
     </items>
